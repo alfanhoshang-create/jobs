@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-28T16:40:52.390489+00:00",
-  "total": 547,
+  "generated_at": "2026-11-29T16:47:27.043331+00:00",
+  "total": 545,
   "stats": {
-    "fetch_france_travail": 531,
+    "fetch_france_travail": 529,
     "fetch_adzuna": 0,
     "fetch_jooble": 0,
     "fetch_indeed": 1,
@@ -15,6 +15,36 @@
     "fetch_jooble"
   ],
   "jobs": [
+    {
+      "id": "9fa12f6db399",
+      "source": "France Travail",
+      "intitule": "Assistant(e) dentaire qualifié(e) (H/F)",
+      "entreprise": {
+        "nom": "FERNANDEZ EVA"
+      },
+      "lieuTravail": {
+        "libelle": "56 - PLUMELIAU BIEUZY"
+      },
+      "typeContratLibelle": "CDI",
+      "salaire": {
+        "libelle": "Horaire de 15.0 Euros"
+      },
+      "dateCreation": "2026-11-29T16:57:00.278Z",
+      "description": "Le cabinet Dent Ton Poulpe, cabinet de pédodontie exclusive, recherche un(e) assistant(e) dentaire qualifié(e) pour rejoindre son cabinet.\n\nProfil recherché:\n\n    Titulaire du titre professionnel d'assistant(e) dentaire.\n\n    Dynamique, organisé(e) et rigoureux(se).\n\n    Doux/douce, patient(e) et à l'aise avec les enfants.\n\nDébutant(e) accepté(e), sous réserve d'être titulaire du titre d'assistant(e) dentaire\n\nConditions:\n\n    Contrat : CDI ou CDD, à définir.\n\n    Temps de travail : 35 heures sur 4 jours, du lundi au jeudi.\n\n    Horaires : 8h45-13h / 14h-18h30.\n\n    Rémunération : 15 € brut/heure.\n\n    Prise de poste : 1er février 2027.",
+      "origineOffre": {
+        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/216ZDRJ"
+      },
+      "extra": {
+        "dureeTravail": "35H/semaine\nTravail en journée...",
+        "experience": "Débutant accepté",
+        "qualification": "Employé qualifié",
+        "secteur": "Pratique dentaire",
+        "formation": "Bac ou équivalent",
+        "competences": "Accueillir, orienter et renseigner un patient, Relayer de l'information, Renseigner des documents médico-administratifs",
+        "savoirEtre": "Etre à l'écoute, faire preuve d'empathie, Faire preuve de réactivité, Faire preuve de rigueur et de précision",
+        "permis": "B - Véhicule léger"
+      }
+    },
     {
       "id": "64e4a37086b8",
       "source": "France Travail",
@@ -3706,36 +3736,6 @@
       }
     },
     {
-      "id": "e43903b1a99a",
-      "source": "France Travail",
-      "intitule": "Assistant(E)  Dentaire Qualifé(E) (H/F)",
-      "entreprise": {
-        "nom": "ORTHODONTIE VIDAL"
-      },
-      "lieuTravail": {
-        "libelle": "33 - BIGANOS"
-      },
-      "typeContratLibelle": "CDI",
-      "salaire": {
-        "libelle": ""
-      },
-      "dateCreation": "2026-11-13T11:37:51.313Z",
-      "description": "Notre cabinet d'orthodontie, situé dans une zone dynamique et en plein développement, est à la recherche d'un(e) assistant(e) dentaire qualifié(e) pour compléter notre équipe organisée et professionnelle. Nous sommes une équipe composée d'un praticien et de deux assistantes dentaires. Notre cabinet est équipé de deux fauteuils cliniques, d'une salle d'attente, d'un bureau d'accueil, d'une salle de stérilisation et d'un bureau confidentiel. \n\nRejoignez l'aventure ! Participez à  la création d'une ligne de production moderne de gouttières invisibles à l'aide de machines haut de gamme et  des processus de fabrication exclusifs.\n\nDescriptif du poste : En tant qu'assistant(e) dentaire, vos principales missions seront les suivantes :\n\nAccueillir les patients.\nAssurer la stérilisation du matériel.\nEffectuer la maintenance du matériel.\nGérer les commandes et le stock.\nAssurer l'accueil téléphonique et la prise de rendez-vous.\nTravailler au fauteuil à quatre mains.\n\nCompétences requises :\n\nExpérience d'au moins un an en qualité d'assistant(e) dentaire.\nDiplôme d'assistant(e) dentaire.\nMaîtrise des outils informatiques.\n\nSavoir-être professionnels :\n\nAimer le travail en équipe.\nFaire preuve de rigueur.\nAimer les relations humaines.\n\nAvantages sociaux : Complémentaire santé.\n\n\nMERCI DE JOINDRE UNE LETTRE DE MOTIVATION AVEC VOTRE CV.",
-      "origineOffre": {
-        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/216KCBH"
-      },
-      "extra": {
-        "dureeTravail": "35H/semaine\nTravail en journée",
-        "experience": "1 An(s)",
-        "qualification": "Technicien",
-        "secteur": "Pratique dentaire",
-        "formation": "Bac ou équivalent",
-        "competences": "Renseigner des documents médico-administratifs, Accueillir, orienter et renseigner un patient, Relayer de l'information",
-        "savoirEtre": "",
-        "permis": ""
-      }
-    },
-    {
       "id": "21d9943d21a8",
       "source": "France Travail",
       "intitule": "Assistant(e) dentaire (H/F)",
@@ -6016,36 +6016,6 @@
       }
     },
     {
-      "id": "48cd85d3133d",
-      "source": "France Travail",
-      "intitule": "Assistant / Assistante dentaire (H/F)",
-      "entreprise": {
-        "nom": "MUTUALITE FRANCAISE - PYRENEES ATLANTIQU"
-      },
-      "lieuTravail": {
-        "libelle": "64 - ANGLET"
-      },
-      "typeContratLibelle": "CDD - 3 Mois",
-      "salaire": {
-        "libelle": ""
-      },
-      "dateCreation": "2026-10-30T14:03:35.176Z",
-      "description": "Le Centre de Santé Dentaire d'Anglet recrute un(e) Assistant(e) Dentaire diplômé(e).\n\nMFPA renforce son équipe  par le recrutement d'une Assistant(e) Dentaire(F/H) à temps complet en CDD.\nVos qualités humaines, votre envie d'apprendre, votre dynamisme et votre rigueur vous offriront de vraies perspectives de carrière.\nVous avez à cœur d'apporter écoute, conseils, soins de qualité dans une relation complète avec le patient et de contribuer en équipe au développement de notre activité.\n\nNotre équipe est accueillante et chaleureuse, les valeurs de partage et de vivre ensemble sont, pour nous, essentielles.\n\nChez Mutualité Française des Pyrénées Atlantiques, vous bénéficierez d'avantages sociaux tels que les tickets restaurants, une mutuelle, remises, CSE, .\n\n\nRejoignez notre équipe dans laquelle vous vous épanouirez auprès d'une équipe engagée et passionnée et venez partager nos valeurs.",
-      "origineOffre": {
-        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/215WMBC"
-      },
-      "extra": {
-        "dureeTravail": "Temps partiel - 34H45/semaine\nTravail en journée...",
-        "experience": "Débutant accepté",
-        "qualification": "Employé qualifié",
-        "secteur": "Autres assurances",
-        "formation": "CAP, BEP et équivalents",
-        "competences": "Renseigner des documents médico-administratifs",
-        "savoirEtre": "Etre à l'écoute, faire preuve d'empathie, Etre force de proposition, Faire preuve de contrôle de soi",
-        "permis": ""
-      }
-    },
-    {
       "id": "236a05937d23",
       "source": "France Travail",
       "intitule": "Assistant dentaire en orthodontie (H/F)",
@@ -6162,36 +6132,6 @@
         "formation": "Bac ou équivalent",
         "competences": "Accueillir, orienter et renseigner un patient, Relayer de l'information, Renseigner des documents médico-administratifs, Assister le praticien dentaire (présentation des instruments) pendant l'intervention, Assurer le suivi des stocks en temps réel, Conseiller, accompagner une personne, Créer une relation de confiance, Définir des besoins en approvisionnement, Désinfecter et décontaminer un équipement, Installer le patient pour la consultation ou l'examen, Nettoyer et stériliser les instruments dentaires, Préparer le matériel, les produits selon les indications du praticien et la nature de l'intervention, Préparer les salles de soins et le matériel nécessaire aux interventions, Réceptionner les éléments médico-techniques et en informer le praticien, le patient en vue de l'intervention, Respecter les normes de sécurité et d'hygiène, Respecter les protocoles de nettoyage et de désinfection, Respecter les règles de Qualité, Hygiène, Sécurité, Santé et Environnement (QHSSE), Respecter les règles d'éthique et de déontologie",
         "savoirEtre": "Avoir l'esprit d'équipe, Etre à l'écoute, faire preuve d'empathie, Faire preuve de réactivité",
-        "permis": ""
-      }
-    },
-    {
-      "id": "f5c6e2f46671",
-      "source": "France Travail",
-      "intitule": "Assistant Dentaire Qualifié H/F  -  Toulouse 37h / semaine (H/F)",
-      "entreprise": {
-        "nom": "DENTELIA"
-      },
-      "lieuTravail": {
-        "libelle": "31 - Toulouse"
-      },
-      "typeContratLibelle": "CDI",
-      "salaire": {
-        "libelle": "Mensuel de 2200.0 Euros à 2400.0 Euros - Tickets restaurant avec une prise en charge par l'employeur à hauteur de 60 %\nMutuelle d'entreprise avec prise en charge à hauteur de 60%\nPrise en charge du titre de transport à 50 % par l'employeur"
-      },
-      "dateCreation": "2026-10-29T17:54:41.850Z",
-      "description": "Assistante dentaire (H/F) \nVos missions :\nAccueil des patients\nAssistanat au fauteuil (un vrai travail à 4 mains)\nStérilisation et entretien du matériel (facilitée par du matériel haut de gamme)\nGestion de la prothèse\nContribuer à la montée en compétences des praticiens\nAssurer l'éducation bucco-dentaire des patients\nGestion de son cabinet\nGestion des stocks\nParticipation au bon fonctionnement du centre et au maintien d'une ambiance conviviale\n\nVos avantages :\nTickets restaurant avec une prise en charge par l'employeur à hauteur de 60 %\nMutuelle d'entreprise avec prise en charge à hauteur de 60%\nPrise en charge du titre de transport à 50 % par l'employeur\nCSE\nSalaire :  2 263€ bruts / mois à 2463€ pour 37h / semaine\n\nVotre profil : \nDe formation Assistant(e) Dentaire diplômé(e). Vous êtes rigoureux(se), polyvalent(e) et empathique, vous disposez de solides capacités à travailler en équipe dans un environnement moderne et bienveillant et faites preuve d'une grande réactivité. Excellent relationnel et sens de l'accueil patient.\n\nPassionné(e) par le domaine dentaire, ce poste est une opportunité unique d'intégrer un centre reconnu pour la qualité de ses soins et le bien-être de ses patients.\n\nDentelia est un employeur inclusif, nous encourageons les candidatures des personnes en situation de handicap (RQTH). Nous mettons en place des aménagements pour garantir l'égalité des chances et l'intégration professionnelle.\nDentelia est reconnue comme une \"Great Place to Work\", soulignant notre engagement envers le bien-être des employés et un environnement de travail de qualité.",
-      "origineOffre": {
-        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/215VTWB"
-      },
-      "extra": {
-        "dureeTravail": "37H/semaine\nTravail en journée",
-        "experience": "2 An(s)",
-        "qualification": "Employé qualifié",
-        "secteur": "Pratique dentaire",
-        "formation": "Bac+3, Bac+4 ou équivalents",
-        "competences": "Relayer de l'information, Renseigner des documents médico-administratifs, Accueillir, orienter et renseigner un patient",
-        "savoirEtre": "Avoir l'esprit d'équipe, Etre à l'écoute, faire preuve d'empathie, Etre force de proposition",
         "permis": ""
       }
     },
@@ -9341,6 +9281,36 @@
         "secteur": "Fabrication de matériel médico-chirurgical et dentaire",
         "formation": "",
         "competences": "Effectuer les opérations préparatoires à la conception de l'élément prothétique",
+        "savoirEtre": "",
+        "permis": ""
+      }
+    },
+    {
+      "id": "4764875bc5a3",
+      "source": "France Travail",
+      "intitule": "Assistant dentaire H/F",
+      "entreprise": {
+        "nom": "Confidentiel"
+      },
+      "lieuTravail": {
+        "libelle": "33 - Gironde"
+      },
+      "typeContratLibelle": "CDI",
+      "salaire": {
+        "libelle": ""
+      },
+      "dateCreation": "2026-11-28T21:31:26.304Z",
+      "description": "RECRUTEMENT - ASSISTANT(E) DENTAIRE QUALIFIÉ(E)\nCDD - 35 h/semaine - Mérignac (quartier Capeyron)\nPour remplacer une collaboratrice en arrêt maladie (avec une prolongation possible dans le cadre d'un congé maternité), notre cabinet de Mérignac Capeyron recherche un(e) assistant(e) dentaire diplômé(e).\n\nLe poste\nContrat : CDD\nTemps de travail : 35 heures par semaine\nHoraires : 9h-13h / 14h-18h45\nRepos le mercredi\n\nVotre profil\nTitulaire du diplôme d'assistant(e) dentaire\nDynamique, organisé(e) et rigoureux(se)\nAccueil chaleureux et vrai sens du contact avec les patients\nBienveillant(e), investi(e) et à l'aise dans le travail en équipe.\n\nChez nous, le savoir-être compte autant que les compétences !\n\nPour postuler\nEnvie de rejoindre une équipe soudée et motivée ? Envoyez-nous votre CV avec quelques mots pour vous présenter. Nous serons ravis de faire votre connaissance.\n\nType d'emploi : CDI, Temps plein\n\nRémunération : 2 280,00€ par mois\n\nFormation:\n* Baccalauréat / Niveau bac (Optionnel)\n\nLieu du poste : En présentiel",
+      "origineOffre": {
+        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/9310508"
+      },
+      "extra": {
+        "dureeTravail": "",
+        "experience": "Débutant accepté",
+        "qualification": "",
+        "secteur": "",
+        "formation": "",
+        "competences": "",
         "savoirEtre": "",
         "permis": ""
       }
@@ -15879,36 +15849,6 @@
         "experience": "Débutant accepté",
         "qualification": "",
         "secteur": "",
-        "formation": "",
-        "competences": "",
-        "savoirEtre": "",
-        "permis": ""
-      }
-    },
-    {
-      "id": "4bceabc6f995",
-      "source": "France Travail",
-      "intitule": "Chargé de recouvrement H/F",
-      "entreprise": {
-        "nom": "GROUPE MAUFFREY"
-      },
-      "lieuTravail": {
-        "libelle": "88 - Saint-Nabord"
-      },
-      "typeContratLibelle": "CDI",
-      "salaire": {
-        "libelle": ""
-      },
-      "dateCreation": "2026-10-31T07:13:53.707Z",
-      "description": "Le groupe Mauffrey, acteur majeur du transport et de la logistique, s'appuie sur une organisation financière structurée afin de garantir la maitrise de ses risques et la sécurisation de ses flux financiers. \nDans ce contexte, nous recrutons un(e) Chargé(e) de Recouvrement, afin de renforcer notre service Crédit Clients & Recouvrement et contribuer à l'optimisation du recouvrement de nos créances clients. \nRattaché(e) au Responsable Crédit Client, vous serez un véritable acteur de la performance financière du Groupe en contribuant à la réduction des délais de paiement et à la sécurisation des encaissements en mettant en œuvre les actions de recouvrement adaptées aux différentes situations rencontrées. \nVous serez amené(e) à : \n→ Gestion et suivi du recouvrement\n\n- Gérer un portefeuille clients pour plusieurs filiales et activités du Groupe en lien avec les Directeurs,\n- Assurer les relances clients et mettre en œuvre les actions de recouvrement adaptées (amiable ou judiciaire),\n- Négocier et suivre les échéanciers de paiement,\n- Contrôler les encaissements.\n→ Analyse et traitement des impayés\n- Analyser les situations d'implayés et identifier les causes des retards,\n- Élaborer des plans de remboursement intégral ou échelonné de la dette,\n- Mettre en place des procédures judiciaires en lien avec le service contentieux ou la Direction Juridique si nécessaire. \n→ Missions annexes\n- Participations aux projets du service\n- Soutien aux différentes missions du service crédit client : recouvrement, ouverture des comptes, encaissements etc.\nContrat : CDI\n\n\nIssu(e) d'une formation Bac+2 à Bac+3 en gestion, comptabilité ou finance, vous justifiez idéalement d'une première expérience réussie dans le domaine du recouvrement ou de la relation client. \n- Vous êtes reconnu(e) pour votre rigueur, votre sens de l'organisation et votre aisance relationnelle\n- Vous appréciez le travail en équipe et la collaboration avec des interlocuteurs variés \n- Vous maîtrisez les outils bureautiques et connaissez le fonctionnement d'un logiciel de recouvrement\n- Vous êtes réactif(ve), persévérant(e) et savez faire preuve de fermeté et de diplomatie\nAlors ce poste est fait pour vous ! Devenir Chargé de Recouvrement H/F au sein du Groupe Mauffrey c'est :\n- Bénéficier d'un parcours d'intégration individuel et sur mesure\n- Participer à de nombreux challenges avec une équipe dynamique\n- Avoir des possibilités d'évolution interne et de mobilité géographique \n- Bénéficier d'avantages : CSE, Intéressement, Crèche d'entreprise, Action Logement, Salle de sports\n- Avoir la possibilité de télétravailler",
-      "origineOffre": {
-        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/8434168"
-      },
-      "extra": {
-        "dureeTravail": "",
-        "experience": "Débutant accepté",
-        "qualification": "",
-        "secteur": "Transports routiers de fret interurbains",
         "formation": "",
         "competences": "",
         "savoirEtre": "",
