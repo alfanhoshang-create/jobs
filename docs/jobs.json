@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24T15:29:19.862399+00:00",
-  "total": 512,
+  "generated_at": "2026-12-25T15:30:55.458540+00:00",
+  "total": 505,
   "stats": {
-    "fetch_france_travail": 496,
+    "fetch_france_travail": 489,
     "fetch_adzuna": 0,
     "fetch_jooble": 0,
     "fetch_indeed": 1,
@@ -1212,36 +1212,6 @@
         "formation": "",
         "competences": "Accueillir, orienter et renseigner un patient, Relayer de l'information, Renseigner des documents médico-administratifs",
         "savoirEtre": "Etre à l'écoute, faire preuve d'empathie, Faire preuve de rigueur et de précision, Faire preuve de réactivité",
-        "permis": ""
-      }
-    },
-    {
-      "id": "c7ad91e4ed81",
-      "source": "France Travail",
-      "intitule": "Assistant / Assistante dentaire (H/F)",
-      "entreprise": {
-        "nom": "Confidentiel"
-      },
-      "lieuTravail": {
-        "libelle": "76 - ROUEN"
-      },
-      "typeContratLibelle": "CDI",
-      "salaire": {
-        "libelle": ""
-      },
-      "dateCreation": "2026-12-21T09:38:23.627Z",
-      "description": "*** Ce recrutement s'adresse à des personnes qui possèdent les compétences incontournables du métier assistant dentaire ou récemment formées au métier ***\n\nVous apportez un appui technique au praticien(ne) dans la réalisation des soins.\nVous réalisez l'accueil téléphonique et physique des patients , ainsi que des tâches administratives.\n\nVotre expériences antérieures en lien avec un environnement exigeant l'organisation, l'hygiène seront déterminantes pour être sélectionné.e",
-      "origineOffre": {
-        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/217VYGH"
-      },
-      "extra": {
-        "dureeTravail": "35H/semaine\nTravail en journée",
-        "experience": "6 Mois",
-        "qualification": "Employé qualifié",
-        "secteur": "Pratique dentaire",
-        "formation": "Bac ou équivalent",
-        "competences": "Assistance en chirurgie dentaire, Hygiène bucco-dentaire, Terminologie médicale, Suivi des paiements et des facturations, Renseigner des documents médico-administratifs, Accueillir, orienter et renseigner un patient, Relayer de l'information, Gérer les agendas et planifier des rendez-vous, Désinfecter et décontaminer un équipement, Nettoyer et stériliser les instruments dentaires, Gérer les dossiers des patients, Respecter les normes de sécurité et d'hygiène, Respecter les protocoles de nettoyage et de désinfection, Assurer la gestion administrative d'une activité, Préparer le matériel, les produits selon les indications du praticien et la nature de l'intervention, Assister le praticien dentaire (présentation des instruments) pendant l'intervention, Réceptionner les éléments médico-techniques et en informer le praticien, le patient en vue de l'intervention, Installer le patient pour la consultation ou l'examen",
-        "savoirEtre": "Faire preuve de rigueur et de précision, Organiser son travail selon les priorités et les objectifs",
         "permis": ""
       }
     },
@@ -2506,6 +2476,36 @@
       }
     },
     {
+      "id": "1602e95c7fd2",
+      "source": "France Travail",
+      "intitule": "Assistant(e) dentaire contrat d'alternance (H/F)",
+      "entreprise": {
+        "nom": "DENTAL CARE"
+      },
+      "lieuTravail": {
+        "libelle": "06 - CARROS"
+      },
+      "typeContratLibelle": "CDI",
+      "salaire": {
+        "libelle": ""
+      },
+      "dateCreation": "2026-12-14T19:16:13.043Z",
+      "description": "poste en contrat de professionnalisation au cabinet à Carros,\norienté prothèse dentaire (assistance aux soins prothétique, suivi laboratoire, stérilisation et accueil).\ncandidat(e) éligible l'alternance et motivé(e) ,connaissances en prothèse appréciées\nrémunération selon grille légale/convention collective des cabinets dentaires",
+      "origineOffre": {
+        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/217QJLB"
+      },
+      "extra": {
+        "dureeTravail": "35H/semaine\nTravail en journée...",
+        "experience": "Débutant accepté",
+        "qualification": "Employé non qualifié",
+        "secteur": "Supports juridiques de gestion de patrimoine mobilier",
+        "formation": "Bac+2 ou équivalents",
+        "competences": "Expertise en nouvelles technologies de matériaux dentaires, Orthodontie, Suivi des paiements et des facturations, Techniques de soins dentaires, Accueillir, orienter et renseigner un patient, Relayer de l'information, Renseigner des documents médico-administratifs",
+        "savoirEtre": "",
+        "permis": ""
+      }
+    },
+    {
       "id": "f162e6319271",
       "source": "France Travail",
       "intitule": "Assistant / Assistante dentaire (H/F)",
@@ -2621,36 +2621,6 @@
         "secteur": "Pratique dentaire",
         "formation": "Niveau Bac",
         "competences": "Accueillir, orienter et renseigner un patient, Relayer de l'information, Renseigner des documents médico-administratifs",
-        "savoirEtre": "",
-        "permis": ""
-      }
-    },
-    {
-      "id": "1602e95c7fd2",
-      "source": "France Travail",
-      "intitule": "Assistant(e) dentaire contrat d'alternance (H/F)",
-      "entreprise": {
-        "nom": "DENTAL CARE"
-      },
-      "lieuTravail": {
-        "libelle": "06 - CARROS"
-      },
-      "typeContratLibelle": "CDI",
-      "salaire": {
-        "libelle": ""
-      },
-      "dateCreation": "2026-12-14T19:16:13.043Z",
-      "description": "poste en contrat de professionnalisation au cabinet à Carros,\norienté prothèse dentaire (assistance aux soins prothétique, suivi laboratoire, stérilisation et accueil).\ncandidat(e) éligible l'alternance et motivé(e) ,connaissances en prothèse appréciées\nrémunération selon grille légale/convention collective des cabinets dentaires",
-      "origineOffre": {
-        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/217QJLB"
-      },
-      "extra": {
-        "dureeTravail": "35H/semaine\nTravail en journée...",
-        "experience": "Débutant accepté",
-        "qualification": "Employé non qualifié",
-        "secteur": "Supports juridiques de gestion de patrimoine mobilier",
-        "formation": "Bac+2 ou équivalents",
-        "competences": "Expertise en nouvelles technologies de matériaux dentaires, Orthodontie, Suivi des paiements et des facturations, Techniques de soins dentaires, Accueillir, orienter et renseigner un patient, Relayer de l'information, Renseigner des documents médico-administratifs",
         "savoirEtre": "",
         "permis": ""
       }
@@ -3342,36 +3312,6 @@
         "formation": "Bac ou équivalent",
         "competences": "Accueillir, orienter et renseigner un patient, Relayer de l'information, Renseigner des documents médico-administratifs",
         "savoirEtre": "Organiser son travail selon les priorités et les objectifs, Faire preuve de rigueur et de précision, Avoir le sens du service",
-        "permis": ""
-      }
-    },
-    {
-      "id": "462faa9be955",
-      "source": "France Travail",
-      "intitule": "Assistant / Assistante dentaire qualifié(e) (H/F)",
-      "entreprise": {
-        "nom": "Confidentiel"
-      },
-      "lieuTravail": {
-        "libelle": "13 - MARSEILLE"
-      },
-      "typeContratLibelle": "CDI",
-      "salaire": {
-        "libelle": "Mensuel de 2400.0 Euros"
-      },
-      "dateCreation": "2026-12-11T10:33:44.061Z",
-      "description": "À propos de notre cabinet\nInstallé au cœur du quartier historique de St Victor à Marseille depuis 35 ans, notre cabinet bénéficie d'une patientèle fidèle et d'un environnement de travail stable et chaleureux. Nous privilégions la qualité des soins et la relation de confiance avec nos patients, au sein d'une structure qui allie expérience et professionnalisme.\nVos missions\nEn tant qu'assistant(e) dentaire multi-tâches, vous jouerez un rôle clé dans le bon fonctionnement du cabinet et l'accompagnement de nos patients. Vos missions principales seront :\nAccueil et gestion administrative : Accueil physique et téléphonique des patients, gestion du planning de rendez-vous et suivi rigoureux des dossiers patients.\nAssistance au fauteuil : Aide au praticien lors des soins via le travail à 4 mains (préparation du matériel et des produits nécessaires).\nHygiène et logistique : Préparation, stérilisation et entretien du matériel médical.\nNote : Ce poste ne comporte aucune mission d'implantologie.\nVotre profil\nNous recherchons une personne autonome, organisée et dotée d'un excellent sens du relationnel.\nExpérience : Une expérience de 3 à 5 ans en cabinet dentaire est impérativement exigée.\nCompétences : Maîtrise du travail à 4 mains, rigueur dans le suivi des dossiers et aisance avec les outils de gestion de planning.\nQualités : Diplomatie, esprit d'équipe et capacité à gérer l'accueil des patients avec bienveillance.\nConditions et avantages\nHoraires : Du lundi au vendredi.\nÉquilibre vie pro/vie perso : Un après-midi libre un mercredi sur deux pour vous permettre de concilier au mieux vos activités personnelles.\nSalaire : 2400 € Brut mensuel",
-      "origineOffre": {
-        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/217NJSM"
-      },
-      "extra": {
-        "dureeTravail": "37H/semaine\nTravail en journée",
-        "experience": "3 An(s)",
-        "qualification": "Employé qualifié",
-        "secteur": "Pratique dentaire",
-        "formation": "",
-        "competences": "Relayer de l'information, Renseigner des documents médico-administratifs, Accueillir, orienter et renseigner un patient",
-        "savoirEtre": "",
         "permis": ""
       }
     },
@@ -4096,36 +4036,6 @@
       }
     },
     {
-      "id": "8855cd4cc8da",
-      "source": "France Travail",
-      "intitule": "Assistant(e) Dentaire qualifié(e) - Les Essarts Le Roi (78) (H/F)",
-      "entreprise": {
-        "nom": "EVOLUSANTE"
-      },
-      "lieuTravail": {
-        "libelle": "78 - Les Essarts-le-Roi"
-      },
-      "typeContratLibelle": "CDI",
-      "salaire": {
-        "libelle": "Mensuel de 2200.0 Euros à 2550.0 Euros"
-      },
-      "dateCreation": "2026-12-08T12:44:35.042Z",
-      "description": "Vous êtes assistant(e) dentaire qualifié(e) et recherchez une structure moderne, agréable et dans laquelle vous pourrez réellement vous investir ?\n\nNotre centre dentaire situé aux Essarts-le-Roi (78) recherche un(e) assistant(e) dentaire qualifié(e) pour rejoindre son équipe.\n\nVous évoluerez dans un environnement moderne, doté d'un très beau plateau technique et offrant d'excellentes conditions de travail au quotidien.\n\nVous rejoindrez une équipe déjà structurée, composée notamment de trois assistantes dentaires et d'une secrétaire médicale, dans une ambiance professionnelle, dynamique et conviviale où l'entraide et le travail en équipe occupent une place essentielle.\n\nNous recherchons une personne rigoureuse, organisée, dynamique et impliquée, appréciant le travail à quatre mains, le contact avec les patients et souhaitant s'inscrire durablement au sein d'une structure de qualité.\n\nVotre expérience et votre savoir-faire seront pleinement valorisés, tout en vous permettant de continuer à développer vos compétences aux côtés d'une équipe investie.\n\nSi vous recherchez un beau cadre de travail, une équipe déjà en place et une structure où vous pourrez exercer pleinement votre métier dans de bonnes conditions, nous serons ravis de vous rencontrer.\n\nLe poste\nTravail à 4 mains\nPréparation des plateaux technique avant chaque soin\nDécontamine, nettoie, stérilise et range le matériel\nGérer les déchets\nGestion de l'agenda, confirmation des rendez vous\nGestion et suivi des dossiers patients\nAssure la liaison avec les labos de prothèses\nGestion des règlements\nProfil\nBonne élocution\nSens du travail en équipe\nDiplôme\nTitre RNCP Assistant(e) dentaire\nLogiciel Dentaire\nVeasy\nLogiciel Médical\nDoctolib\nHoraires\nLundi 09:00-13:00 14:00-19:00\nMercredi 09:00-13:00 14:00-19:00\nJeudi 09:00-13:00 14:00-19:00\nVendredi 09:00-13:00 14:00-19:00\nType de contrat\nCDI\nRémunération\nUne fourchette comprise entre 2200 € brut et 2550 € brut",
-      "origineOffre": {
-        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/217KHJW"
-      },
-      "extra": {
-        "dureeTravail": "39H/semaine\nTravail en journée",
-        "experience": "18 Mois",
-        "qualification": "Ouvrier spécialisé",
-        "secteur": "Conseil pour les affaires et autres conseils de gestion",
-        "formation": "",
-        "competences": "Accueillir, orienter et renseigner un patient, Relayer de l'information, Renseigner des documents médico-administratifs",
-        "savoirEtre": "",
-        "permis": ""
-      }
-    },
-    {
       "id": "d5a3f1f9fd67",
       "source": "France Travail",
       "intitule": "Assistant(e) Dentaire en alternance - Orthodontie Paris 17 (H/F)",
@@ -4151,6 +4061,36 @@
         "secteur": "Conseil pour les affaires et autres conseils de gestion",
         "formation": "",
         "competences": "Prévention des risques médicaux, Paramétrer, ajuster, et poser un appareillage médical, Réaliser l'empreinte négative pour la fabrication de l'élément prothétique et procéder à la pose, Sélectionner le matériel, les produits et réaliser les soins",
+        "savoirEtre": "",
+        "permis": ""
+      }
+    },
+    {
+      "id": "8855cd4cc8da",
+      "source": "France Travail",
+      "intitule": "Assistant(e) Dentaire qualifié(e) - Les Essarts Le Roi (78) (H/F)",
+      "entreprise": {
+        "nom": "EVOLUSANTE"
+      },
+      "lieuTravail": {
+        "libelle": "78 - Les Essarts-le-Roi"
+      },
+      "typeContratLibelle": "CDI",
+      "salaire": {
+        "libelle": "Mensuel de 2200.0 Euros à 2550.0 Euros"
+      },
+      "dateCreation": "2026-12-08T12:44:35.042Z",
+      "description": "Vous êtes assistant(e) dentaire qualifié(e) et recherchez une structure moderne, agréable et dans laquelle vous pourrez réellement vous investir ?\n\nNotre centre dentaire situé aux Essarts-le-Roi (78) recherche un(e) assistant(e) dentaire qualifié(e) pour rejoindre son équipe.\n\nVous évoluerez dans un environnement moderne, doté d'un très beau plateau technique et offrant d'excellentes conditions de travail au quotidien.\n\nVous rejoindrez une équipe déjà structurée, composée notamment de trois assistantes dentaires et d'une secrétaire médicale, dans une ambiance professionnelle, dynamique et conviviale où l'entraide et le travail en équipe occupent une place essentielle.\n\nNous recherchons une personne rigoureuse, organisée, dynamique et impliquée, appréciant le travail à quatre mains, le contact avec les patients et souhaitant s'inscrire durablement au sein d'une structure de qualité.\n\nVotre expérience et votre savoir-faire seront pleinement valorisés, tout en vous permettant de continuer à développer vos compétences aux côtés d'une équipe investie.\n\nSi vous recherchez un beau cadre de travail, une équipe déjà en place et une structure où vous pourrez exercer pleinement votre métier dans de bonnes conditions, nous serons ravis de vous rencontrer.\n\nLe poste\nTravail à 4 mains\nPréparation des plateaux technique avant chaque soin\nDécontamine, nettoie, stérilise et range le matériel\nGérer les déchets\nGestion de l'agenda, confirmation des rendez vous\nGestion et suivi des dossiers patients\nAssure la liaison avec les labos de prothèses\nGestion des règlements\nProfil\nBonne élocution\nSens du travail en équipe\nDiplôme\nTitre RNCP Assistant(e) dentaire\nLogiciel Dentaire\nVeasy\nLogiciel Médical\nDoctolib\nHoraires\nLundi 09:00-13:00 14:00-19:00\nMercredi 09:00-13:00 14:00-19:00\nJeudi 09:00-13:00 14:00-19:00\nVendredi 09:00-13:00 14:00-19:00\nType de contrat\nCDI\nRémunération\nUne fourchette comprise entre 2200 € brut et 2550 € brut",
+      "origineOffre": {
+        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/217KHJW"
+      },
+      "extra": {
+        "dureeTravail": "39H/semaine\nTravail en journée",
+        "experience": "18 Mois",
+        "qualification": "Ouvrier spécialisé",
+        "secteur": "Conseil pour les affaires et autres conseils de gestion",
+        "formation": "",
+        "competences": "Accueillir, orienter et renseigner un patient, Relayer de l'information, Renseigner des documents médico-administratifs",
         "savoirEtre": "",
         "permis": ""
       }
@@ -5266,36 +5206,6 @@
       }
     },
     {
-      "id": "ab4e9bf52744",
-      "source": "France Travail",
-      "intitule": "Assistant dentaire en alternance (H/F)",
-      "entreprise": {
-        "nom": "EL KAIDI BOURAOUI LATIFA"
-      },
-      "lieuTravail": {
-        "libelle": "45 - ST PRYVE ST MESMIN"
-      },
-      "typeContratLibelle": "CDD - 18 Mois",
-      "salaire": {
-        "libelle": ""
-      },
-      "dateCreation": "2026-12-01T16:54:26.880Z",
-      "description": "Notre établissement recherche une personne compétente pour assumer des tâches essentielles au sein d'un cabinet dentaire :\n- Assurer le nettoyage, la désinfection et la stérilisation des instruments dentaires, \n- Aider le praticien à soigner au mieux,\n- Gestion administrative des feuilles de soins et facturations,\n- Accompagner les patients dans leur prise en charge.\n\nPoste en alternance pour un rythme d'une journée de cours à l'école d'assistanat et le reste du temps au cabinet dentaire.",
-      "origineOffre": {
-        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/217CNRR"
-      },
-      "extra": {
-        "dureeTravail": "39H/semaine\nTravail en journée...",
-        "experience": "Débutant accepté",
-        "qualification": "Employé non qualifié",
-        "secteur": "Pratique dentaire",
-        "formation": "Bac ou équivalent",
-        "competences": "Relayer de l'information, Renseigner des documents médico-administratifs, Accueillir, orienter et renseigner un patient",
-        "savoirEtre": "",
-        "permis": ""
-      }
-    },
-    {
       "id": "7bf151a68df3",
       "source": "France Travail",
       "intitule": "Assistant dentaire qualifié H/F (H/F)",
@@ -5322,36 +5232,6 @@
         "formation": "Niveau Bac",
         "competences": "Relayer de l'information, Renseigner des documents médico-administratifs, Accueillir, orienter et renseigner un patient",
         "savoirEtre": "",
-        "permis": ""
-      }
-    },
-    {
-      "id": "37db6c70513b",
-      "source": "France Travail",
-      "intitule": "Assistant(e) dentaire qualifié(e) (H/F)",
-      "entreprise": {
-        "nom": "CAB DENTERA"
-      },
-      "lieuTravail": {
-        "libelle": "971 - Bouillante"
-      },
-      "typeContratLibelle": "CDI",
-      "salaire": {
-        "libelle": ""
-      },
-      "dateCreation": "2026-11-24T10:15:49.020Z",
-      "description": "CAB DENTERA RECRUTE - Bouillante (971)\nRejoignez un cabinet dynamique, une équipe solidaire et un projet de développement ambitieux !\nCab Dentera propose des soins de qualité pour tous les guadeloupéens dans un environnement où chacun peut progresser, s'épanouir et contribuer à la réussite du projet collectif. \nLa bonne ambiance, le respect mutuel, l'entraide et la solidarité sont des valeurs essentielles de notre équipe.\nVos missions\n- Accueillir, installer et accompagner les patients ; préparer les séances de soins.\n- Assister les praticiens au fauteuil à quatre mains dans le cadre réglementaire.\n- Préparer instruments, plateaux techniques, équipements et matériaux.\n- Appliquer les protocoles d'hygiène, d'asepsie, de désinfection, de stérilisation et de traçabilité.\n- Préparer, nettoyer et remettre en état les salles de soins.\n- Gérer les stocks, commandes et matériels ; coordonner le parcours patient avec secrétariat et laboratoires.\n- Participer aux réunions d'équipe et à l'amélioration continue.\nVotre profil\nTitre professionnel d'assistant(e) dentaire reconnu pour exercer en France et conditions réglementaires remplies. Maîtrise de l'assistance au fauteuil, de l'hygiène et de la stérilisation ; expérience en cabinet nécessaire. Rigueur, réactivité, sens du patient, coopération, respect, entraide et volonté d'apprendre sont déterminants.\nCe que nous proposons\nUne équipe accueillante et solidaire ; un projet de développement ; une intégration progressive accompagnée par les collègues ; des échanges réguliers avec les associés ; une participation à l'amélioration des pratiques.",
-      "origineOffre": {
-        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/216TTRJ"
-      },
-      "extra": {
-        "dureeTravail": "Temps partiel - 25H/semaine\nTravail en journée",
-        "experience": "Débutant accepté",
-        "qualification": "Employé qualifié",
-        "secteur": "Activités des sièges sociaux",
-        "formation": "Bac ou équivalent",
-        "competences": "Accueillir, orienter et renseigner un patient, Relayer de l'information, Renseigner des documents médico-administratifs, Travail en équipe pluridisciplinaire, Assistance au fauteuil, Commandes matériels, Gestion de stocks",
-        "savoirEtre": "Faire preuve de rigueur et de précision, Faire preuve de réactivité, Etre à l'écoute, faire preuve d'empathie",
         "permis": ""
       }
     },
@@ -5472,36 +5352,6 @@
         "formation": "Bac+2 ou équivalents",
         "competences": "Techniques de gestion du stress pour les patients, Accueillir, orienter et renseigner un patient, Relayer de l'information, Renseigner des documents médico-administratifs, Agir rapidement en cas d'urgence dentaire, Assister le praticien dentaire (présentation des instruments) pendant l'intervention, Assurer le suivi des stocks en temps réel, Conseiller, accompagner une personne, Contrôler la conformité d'un équipement, d'une machine, d'une installation, Créer une relation de confiance, Désinfecter et décontaminer un équipement, Donner des conseils post-intervention sur l'hygiène bucco-dentaire, Installer le patient pour la consultation ou l'examen, Nettoyer et stériliser les instruments dentaires, Préparer les salles de soins et le matériel nécessaire aux interventions, Réceptionner les éléments médico-techniques et en informer le praticien, le patient en vue de l'intervention, Respecter les protocoles de nettoyage et de désinfection, Respecter les normes de sécurité et d'hygiène, Respecter les règles de Qualité, Hygiène, Sécurité, Santé et Environnement (QHSSE), Respecter les règles d'éthique et de déontologie, Habileté manuelle, Dynamique et motivé(e), Respecter le secret professionnel, Accepter les consignes de ses responsables, Faire preuve d’adaptabilité",
         "savoirEtre": "Avoir l'esprit d'équipe, Organiser son travail selon les priorités et les objectifs, Faire preuve de rigueur et de précision",
-        "permis": ""
-      }
-    },
-    {
-      "id": "dd4fb3f54762",
-      "source": "France Travail",
-      "intitule": "Assistant / Assistante dentaire (H/F)",
-      "entreprise": {
-        "nom": "VALERIE PIGEOT"
-      },
-      "lieuTravail": {
-        "libelle": "27 - EVREUX"
-      },
-      "typeContratLibelle": "CDD - 5 Mois",
-      "salaire": {
-        "libelle": "Horaire de 13.72 Euros"
-      },
-      "dateCreation": "2026-12-01T14:50:54.468Z",
-      "description": "Missions :\n\n- Accueillir les patients et les installer en salle de soins\n- Préparer le matériel et les instruments nécessaires pour les interventions\n- Assister le dentiste lors des soins et interventions au bloc opératoire\n- Assurer la stérilisation et le rangement des instruments\n- Fournir des conseils d'hygiène bucco-dentaire aux patients\n- Saisir les actes dans le logiciel\n- Suivre les stocks de consommables et passer les commandes\n\nPoste en 35h\nType d'emploi : Temps plein, cdd poste à pouvoir début février\nLieu du poste : En présentiel\n\nProfil :\n\nVous êtes diplômé(e) Assistant(e) dentaire qualifié(e) et témoignez de quelques années d'expérience.\n\nVous avez pour souhait d'évoluer dans un cabinet qualitatif à l'ambiance conviviale.\n- Assistance au fauteuil\n- Stérilisation\n- Gestion administrative du cabinet\n\nCabinet fermé le lundi.",
-      "origineOffre": {
-        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/217CGFZ"
-      },
-      "extra": {
-        "dureeTravail": "35H/semaine\nTravail en journée",
-        "experience": "1 An(s) - Poste identique",
-        "qualification": "Employé qualifié",
-        "secteur": "Pratique dentaire",
-        "formation": "Bac ou équivalent",
-        "competences": "Préparer le matériel, les produits selon les indications du praticien et la nature de l'intervention, Préparer, installer un dispositif médico-technique, Désinfecter et décontaminer un équipement, Préparer les salles de soins et le matériel nécessaire aux interventions, Respecter les normes de sécurité et d'hygiène, Assister le praticien dentaire (présentation des instruments) pendant l'intervention, Nettoyer et stériliser les instruments dentaires, Renseigner des documents médico-administratifs, Relayer de l'information, Accueillir, orienter et renseigner un patient",
-        "savoirEtre": "Avoir l'esprit d'équipe, Organiser son travail selon les priorités et les objectifs, Avoir le sens du service",
         "permis": ""
       }
     },
@@ -6102,36 +5952,6 @@
         "formation": "CAP, BEP et équivalents",
         "competences": "Accueillir, orienter et renseigner un patient, Relayer de l'information, Renseigner des documents médico-administratifs",
         "savoirEtre": "Etre à l'écoute, faire preuve d'empathie, Faire preuve de rigueur et de précision, Faire preuve de réactivité",
-        "permis": ""
-      }
-    },
-    {
-      "id": "5e68260193b4",
-      "source": "France Travail",
-      "intitule": "Assistant qualifié/ Assistante dentaire qualifiée (H/F)",
-      "entreprise": {
-        "nom": "SELARL DE CHIRURGIENS-DENTISTES ALEXANDR"
-      },
-      "lieuTravail": {
-        "libelle": "38 - ST EGREVE"
-      },
-      "typeContratLibelle": "CDI",
-      "salaire": {
-        "libelle": "Mensuel de 1897.35 Euros"
-      },
-      "dateCreation": "2026-11-26T11:41:48.794Z",
-      "description": "Cabinet dentaire sur St-Egrève, praticien cherche un Assistant dentaire qualifié (H/F) pour compléter son équipe.\n\nVos missions : \n- Prendre les rendez-vous et organiser le planning,\n- Accueillir les patients, \n- Préparer les plateaux techniques\n- Suivre les travaux de prothèses\n- Assister aux soins dentaires,\n- Aide au fauteuil, travail à 4 mains\n- Stérilisation du matériel et asepsie du cabinet\n- Gérer la partie administrative des factures et des règlements.\n \nDe formation assistant(e) dentaire, vous avez le sens du relationnel, êtes rigoureux(se), dynamique, motivé(e),\n\n\nCabinet très accessible en transports en commun.",
-      "origineOffre": {
-        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/216XHJH"
-      },
-      "extra": {
-        "dureeTravail": "35H/semaine\nTravail en journée",
-        "experience": "1 An(s) - sur même type de poste",
-        "qualification": "Employé qualifié",
-        "secteur": "Pratique dentaire",
-        "formation": "Bac ou équivalent",
-        "competences": "Désinfecter et décontaminer un équipement, Réceptionner les éléments médico-techniques et en informer le praticien, le patient en vue de l'intervention, Préparer le matériel, les produits selon les indications du praticien et la nature de l'intervention, Assister le praticien dentaire (présentation des instruments) pendant l'intervention, Accueillir, orienter et renseigner un patient, Renseigner des documents médico-administratifs, Conseiller, accompagner une personne, Contrôler la conformité d'un équipement, d'une machine, d'une installation, Relayer de l'information",
-        "savoirEtre": "",
         "permis": ""
       }
     },
@@ -9376,6 +9196,216 @@
       }
     },
     {
+      "id": "f3341578a239",
+      "source": "France Travail",
+      "intitule": "Assistant dentaire H/F/X",
+      "entreprise": {
+        "nom": "Mediaso"
+      },
+      "lieuTravail": {
+        "libelle": "974 - Saint-Leu"
+      },
+      "typeContratLibelle": "Intérim - 1 Mois",
+      "salaire": {
+        "libelle": "Horaire de 13.0 Euros à 15.0 Euros"
+      },
+      "dateCreation": "2026-12-25T14:33:27.211Z",
+      "description": "MEDIASO La Réunion est l'agence d'emploi du groupe Intégral, spécialisée dans les secteurs de la santé et du médico-social. Nous accompagnons les établissements du territoire dans leurs besoins en recrutement en proposant des solutions RH adaptées aux exigences des métiers du soin et de l'accompagnement.\n\nBasée à Saint-Pierre, notre agence intervient sur l'ensemble de l'île et met à disposition des professionnels qualifiés pour répondre aux besoins des structures publiques, privées et associatives. Notre équipe assure un suivi attentif des candidats et des partenaires afin de garantir des missions adaptées et un service fiable.\n\nMEDIASO propose des opportunités variées dans tous les métiers de la santé et du médico-social, et accompagne chaque professionnel dans la construction d'un parcours durable et valorisant au sein des établissements réunionnais. \n\n        Nous recrutons pour notre client un.e Assistant.e Dentaire dans le cadre d'un remplacement, en intérim.\n\nVous aurez pour missions :\n\n- Préparer les patients avant leur traitement,\n- Assister le dentiste pendant les soins, en suivant ses instructions avec rigueur et réactivité.\n- Après le traitement, vous assurez les services administratifs auprès des patients, avec écoute et bienveillance.\n  \n Vous justifiez d'au moins 2 ans d'expérience en cabinet dentaire\n\nOrganisé(e), réactif(ve) et doté(e) d'un excellent sens de l'écoute, vous gardez votre calme, même lorsque le rythme s'intensifie. Votre discrétion, votre bienveillance et votre esprit d'équipe font de vous un atout précieux pour les patients comme pour vos collègues.",
+      "origineOffre": {
+        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/0074102"
+      },
+      "extra": {
+        "dureeTravail": "",
+        "experience": "2 An(s)",
+        "qualification": "Employé qualifié",
+        "secteur": "Activités des agences de travail temporaire",
+        "formation": "",
+        "competences": "",
+        "savoirEtre": "",
+        "permis": ""
+      }
+    },
+    {
+      "id": "1eb20b1e942c",
+      "source": "France Travail",
+      "intitule": "Assistant / Assistante dentaire (H/F)",
+      "entreprise": {
+        "nom": "Taga Médical & Scientifique"
+      },
+      "lieuTravail": {
+        "libelle": "13 - Marseille 7e Arrondissement"
+      },
+      "typeContratLibelle": "CDI",
+      "salaire": {
+        "libelle": ""
+      },
+      "dateCreation": "2026-12-25T03:25:00.179Z",
+      "description": "Description du poste :\n\nTaga Médical recrute pour l'un de ses clients, un cabinet dentaire, un(e) assistant(e) dentaire qualifié(e) H/F.Description du poste :En tant qu'assistant(e) dentaire, vous jouerez un rôle clé dans le bon déroulement des activités du cabinet. Vos principales missions incluent :- Assistance au fauteuil : préparation des instruments et du matériel nécessaire pour les interventions, accompagnement du praticien pendant les soins.- Gestion administrative : prise de rendez-vous, accueil des patients, gestion des dossiers médicaux, et suivi des commandes de matériel.- Hygiène et stérilisation : vous veillerez à l'entretien et à la désinfection des équipements médicaux ainsi qu'à la bonne application des protocoles d'hygiène.Profil recherché :Nous recherchons une personne rigoureuse, dynamique et ayant un bon relationnel avec les patients. Vous devez posséder :- Diplôme d'assistante dentaire (ou équivalent reconnu).- Expérience en cabinet dentaire appréciée.- Maîtrise des outils informatiques liés à la gestion administrative.- Connaissance des protocoles d'hygiène et de stérilisation.Qualités requises :- Sens de l'organisation et réactivité.- Bon esprit d'équipe.- Capacité à rassurer les patients et à instaurer un climat de confiance.Conditions et avantages :Nous proposons une rémunération attractive en fonction de l'expérience et des compétences. Ce poste est à pourvoir immédiatement avec possibilité d'évolution selon les performances.Comment postuler ?Si ce poste vous intéresse et que vous êtes disponible, n'hésitez pas à postuler.",
+      "origineOffre": {
+        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/0058332"
+      },
+      "extra": {
+        "dureeTravail": "",
+        "experience": "Débutant accepté",
+        "qualification": "",
+        "secteur": "Autres activités de soutien aux entreprises n.c.a.",
+        "formation": "",
+        "competences": "",
+        "savoirEtre": "",
+        "permis": ""
+      }
+    },
+    {
+      "id": "bbbd99391838",
+      "source": "France Travail",
+      "intitule": "Secrétaire médicale / Assistant(e) dentaire H/F",
+      "entreprise": {
+        "nom": "Confidentiel"
+      },
+      "lieuTravail": {
+        "libelle": "67 - Hipsheim"
+      },
+      "typeContratLibelle": "CDI",
+      "salaire": {
+        "libelle": ""
+      },
+      "dateCreation": "2026-12-24T21:32:07.409Z",
+      "description": "À propos du poste\nVous souhaitez exercer comme secrétaire médicale ou assistant(e) dentaire ? Ce poste associe l'accueil des patient(e)s, le soutien administratif et l'assistance au cabinet. Vous contribuez à un parcours de soins organisé, dans le respect des besoins des patient(e)s et de la coordination avec l'équipe.\n\nResponsabilités\n\n* Accueillez les patient(e)s, recueillez les renseignements utiles et organisez le suivi administratif des dossiers.\n* Préparez les éléments nécessaires aux consultations et assistez l'équipe dentaire lors des soins.\n* Gérez les informations médicales, notamment le codage, et contribuez au suivi des actes et des examens.\n* Votre contribution: des dossiers bien tenus et une assistance attentive aident les collègues à coordonner les soins et les patient(e)s à être accompagné(e)s avec clarté.\n\nProfil recherché\n\nCompétences requises: vous mobilisez vos connaissances en terminologie médicale, anatomie et pédiatrie, ainsi que vos compétences en assistance dentaire et en codage médical. Vous comprenez les principes de l'imagerie médicale afin de contribuer au traitement des informations liées aux examens. Atouts appréciés: une expérience en secrétariat médical ou en assistance dentaire, ainsi qu'une pratique de l'accueil et du suivi des patient(e)s, vous aideront à prendre en charge des missions variées et à collaborer avec l'équipe.\n\nRémunération : 1 795,21€ à 2 895,21€ par mois\n\nLieu du poste : En présentiel",
+      "origineOffre": {
+        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/0055124"
+      },
+      "extra": {
+        "dureeTravail": "",
+        "experience": "Débutant accepté",
+        "qualification": "",
+        "secteur": "",
+        "formation": "",
+        "competences": "",
+        "savoirEtre": "",
+        "permis": ""
+      }
+    },
+    {
+      "id": "0d8570142f43",
+      "source": "France Travail",
+      "intitule": "Secrétaire médicale / Assistant(e) dentaire H/F",
+      "entreprise": {
+        "nom": "Confidentiel"
+      },
+      "lieuTravail": {
+        "libelle": "67 - Hipsheim"
+      },
+      "typeContratLibelle": "CDI",
+      "salaire": {
+        "libelle": ""
+      },
+      "dateCreation": "2026-12-24T21:32:03.866Z",
+      "description": "À propos du poste\nNous recrutons un secrétaire médical ou une secrétaire médicale / un assistant dentaire ou une assistante dentaire. Vous contribuez à l'accueil des patient(e)s et au bon déroulement des activités administratives et d'assistance dentaire, en veillant à la qualité des échanges et à la bonne circulation des informations.\n\nResponsabilités\n\n* Accueillez les patient(e)s, recueillez les renseignements utiles et organisez le suivi administratif des dossiers.\n* Utilisez la terminologie médicale et le codage médical pour consigner les informations avec précision.\n* Apportez une assistance dentaire et contribuez à la préparation des examens d'imagerie médicale, selon les procédures applicables.\n* Tenez compte des connaissances en anatomie et des besoins propres à la pédiatrie dans vos échanges et votre soutien.\n* Votre contribution: des dossiers bien suivis aident les collègues à coordonner les soins et les patient(e)s à mieux comprendre leur parcours.\n\nProfil recherché\n\nCompétences requises: vous savez communiquer avec tact, organiser les informations et assurer un suivi rigoureux, tout en mobilisant la terminologie médicale, le codage médical et les connaissances en anatomie. Atouts appréciés: une expérience en assistance dentaire, en imagerie médicale ou auprès d'un public pédiatrique, ainsi qu'une aisance dans l'accueil et le traitement des dossiers.\n\nRémunération : 1 795,21€ à 2 895,21€ par mois\n\nLieu du poste : En présentiel",
+      "origineOffre": {
+        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/0055059"
+      },
+      "extra": {
+        "dureeTravail": "",
+        "experience": "Débutant accepté",
+        "qualification": "",
+        "secteur": "",
+        "formation": "",
+        "competences": "",
+        "savoirEtre": "",
+        "permis": ""
+      }
+    },
+    {
+      "id": "07a1ac8eeadb",
+      "source": "France Travail",
+      "intitule": "Assistant(e) Dentaire spécialisé(e) en Orthodontie (H/F)",
+      "entreprise": {
+        "nom": "Confidentiel"
+      },
+      "lieuTravail": {
+        "libelle": "75 - Paris"
+      },
+      "typeContratLibelle": "CDI",
+      "salaire": {
+        "libelle": ""
+      },
+      "dateCreation": "2026-12-24T21:32:02.797Z",
+      "description": "Nous recherchons un(e) assistant(e) dentaire qualifiée avec une expérience en orthodontie pour intégrer notre équipe au sein d'un cabinet dynamique.\n\nMissions principales :\n\nAssistance clinique :\n\n* Préparer le fauteuil et le matériel pour les actes orthodontiques\n* Assister le praticien au fauteuil (pose de brackets, activation d'appareils, dépose, etc.)\n* Assurer la stérilisation et la traçabilité du matériel conformément aux normes en vigueur\n* Gérer les photographies, empreintes numériques et radiographies nécessaires au diagnostic et au suivi des traitements\n\nRelation patient :\n\n* Accueillir, informer et rassurer les patients (enfants, adolescents, adultes)\n* Accompagner les patients tout au long du parcours de soins orthodontiques\n* Donner les consignes post-intervention et répondre aux questions courantes\n\nGestion administrative :\n\n* Planifier les rendez-vous et organiser les séances de traitement\n* Assurer le suivi administratif des dossiers patients via le logiciel Orthofast\n* Participer à la gestion des stocks de matériel et fournitures\n* Gérer les relations avec les laboratoires partenaires\n\nProfil recherché :\n\nFormation :\n\n* Titulaire du diplôme d'assistant(e) dentaire (CNQAOS ou équivalent)\n* Une expérience en orthodontie est souhaitée\n* Les candidatures en alternance seront étudiées\n\nCompétences techniques :\n\n* Connaissance des actes orthodontiques et du matériel spécifique\n* Maîtrise des protocoles d'asepsie et d'ergonomie au fauteuil\n* À l'aise avec l'informatique et les logiciels de gestion dentaire Orthofast\n\nQualités personnelles :\n\n* Capacité à fédérer par l'exemplarité et l'engagement\n* Sens de l'organisation, rigueur, et discrétion professionnelle\n* Excellent relationnel, patience, et bienveillance\n* Esprit d'équipe et capacité d'adaptation\n\nConditions de travail :\n\n* CDI sur 4 à 5 jours par semaine avec 2 samedi matin par mois\n* Poste en présentiel au cabinet\n* Tenue professionnelle fournie\n* Prise en charge à 50% du pass navigo\n* Mutuelle d'entreprise\n\nRémunération : 2 000,00€ à 2 400,00€ par mois\n\nAvantages :\n* Prise en charge du transport quotidien\n\nLieu du poste : En présentiel",
+      "origineOffre": {
+        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/0054976"
+      },
+      "extra": {
+        "dureeTravail": "",
+        "experience": "Débutant accepté",
+        "qualification": "",
+        "secteur": "",
+        "formation": "",
+        "competences": "",
+        "savoirEtre": "",
+        "permis": ""
+      }
+    },
+    {
+      "id": "85cde79ec51b",
+      "source": "France Travail",
+      "intitule": "Assistant(e) dentaire qualifié(e) (H/F)",
+      "entreprise": {
+        "nom": "Confidentiel"
+      },
+      "lieuTravail": {
+        "libelle": "84 - Roque-Alric"
+      },
+      "typeContratLibelle": "CDI",
+      "salaire": {
+        "libelle": ""
+      },
+      "dateCreation": "2026-12-24T21:32:00.609Z",
+      "description": "Vous travaillerez au sein d'un cabinet dentaire moderne situé à Orange disposant de 3 fauteuils, d'un bloc opératoire et d'une salle de stérilisation.\n\nLe poste est orienté omnipratique, prothèse fixe, implantologie et esthétique.\n\nType de contrat : Contrat à durée indéterminée\nDurée hebdomadaire de travail : 35 H00 HEBDO\nExpérience : Confirmé\nFormation : CAP, BEP ou équivalent Assistance dentaire Souhaité\nEffectif de l'entreprise : 3 à 5 salariés\nSecteur d'activité : pratique dentaire\n\nRémunération : 2 000,00€ à 2 500,00€ par mois\n\nLieu du poste : En présentiel",
+      "origineOffre": {
+        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/0054938"
+      },
+      "extra": {
+        "dureeTravail": "",
+        "experience": "Débutant accepté",
+        "qualification": "",
+        "secteur": "",
+        "formation": "",
+        "competences": "",
+        "savoirEtre": "",
+        "permis": ""
+      }
+    },
+    {
+      "id": "caa5a151832f",
+      "source": "France Travail",
+      "intitule": "ASSISTANT DENTAIRE - H/F",
+      "entreprise": {
+        "nom": "Mutualité Française Comtoise"
+      },
+      "lieuTravail": {
+        "libelle": "25 - Besançon"
+      },
+      "typeContratLibelle": "CDI",
+      "salaire": {
+        "libelle": ""
+      },
+      "dateCreation": "2026-12-24T19:33:48.991Z",
+      "description": "Description :\n\n\nVous souhaitez rejoindre une équipe qui se mobilise afin de prodiguer des soins variés et de qualités, omni pratique, implantologie ou orthodontie ; alors contactez nous !!\n\nVotre quotidien au sein de notre établissement : \n\n- Accompagner le patient à travers les différentes étapes de prise en charge de ses besoins \n\n- Préparer l'ensemble des instruments, matériaux et matériels nécessaires aux interventions du chirurgien-dentiste et lui apporter une aide technique dans la réalisation des soins\n\n- Assurer l'hygiène et la stérilisation selon la réglementation en rigueur.\n\n- Assurer la gestion administrative de la structure.\n\n \n\nSpécificités du poste : \n\n - travail sur 4 jours / semaine\n\n - travail sur 2 centres dentaires situés à Besançon (Cras + Rodin)\n\n  \n  \nProfil recherché :\n  \n  \n- Diplôme d'assistant(e) dentaire exigé.\n\n- Qualités relationnelles, adaptabilité, rigueur, discrétion, ponctualité et respect des règles d'hygiène sont les qualités attendues pour ce poste.",
+      "origineOffre": {
+        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/0054092"
+      },
+      "extra": {
+        "dureeTravail": "\nTravail en journée",
+        "experience": "Débutant accepté",
+        "qualification": "",
+        "secteur": "Autres activités de soutien aux entreprises n.c.a.",
+        "formation": "",
+        "competences": "",
+        "savoirEtre": "",
+        "permis": ""
+      }
+    },
+    {
       "id": "d712cb46e16f",
       "source": "France Travail",
       "intitule": "Assistant dentaire H/F en intérim",
@@ -9393,36 +9423,6 @@
       "description": "Chez Vitalis Médical Toulouse,\nNous recrutons actuellement un(e) Assistant(e) Dentaire diplômé(e) pour une mission d'intérim à pourvoir dès que possible dans un centre de santé dentaire implanté à Saint-Gaudens.\nVous rejoindrez un établissement spécialisé dans les soins bucco-dentaires, au sein duquel vous travaillerez en étroite collaboration avec les praticiens et les professionnels de l'équipe. Vous contribuerez à assurer le bon déroulement des consultations et à offrir aux patients un accueil de qualité, dans un environnement nécessitant professionnalisme, rigueur et sens de l'organisation.\nEn véritable soutien du praticien, vous interviendrez aussi bien sur les aspects techniques liés aux soins dentaires que sur les tâches administratives indispensables à la bonne gestion de l'activité. Votre rôle sera essentiel pour faciliter le quotidien de l'équipe, optimiser l'organisation des consultations et garantir le respect des protocoles d'hygiène et de sécurité.\nCette mission vous permettra de mettre à profit vos compétences techniques et relationnelles au sein d'une structure où la qualité des soins, la coordination et l'accompagnement des patients occupent une place importante.\nConditions de travail :\nContrat d'intérim\nPrise de poste dès que possible\nPlanning organisé du mardi au vendredi\nPossibilité d'intervenir sur 4 jours par semaine\nRémunération et avantages :\nTaux horaire de 13,80 € brut\nOlivia, Gabie, Yolann et Anthony, nos consultants spécialisés dans le recrutement paramédical, vous accompagnent tout au long de votre parcours et restent disponibles pour répondre à vos questions :\nSur rendez-vous du lundi au vendredi à l'agence\nEn visioconférence\nPar téléphone au 25\nVos missions\nAssister le praticien au fauteuil lors des soins dentaires, notamment dans le cadre du travail à quatre mains\nPréparer, organiser et mettre à disposition les instruments et le matériel nécessaires aux consultations\nAssurer le nettoyage, la désinfection et la stérilisation du matériel dans le respect des protocoles d'hygiène et d'asepsie\nAccueillir les patients et les accompagner tout au long de leur prise en charge\nParticiper à la gestion administrative des dossiers patients et au suivi des consultations\nVeiller à la bonne organisation du cabinet et à la préparation des salles de soins\nCollaborer avec les praticiens et l'équipe du centre afin de garantir une prise en charge efficace et de qualité\nPré-requis\nDiplôme d'Assistant(e) Dentaire obligatoire\nDisponibilité rapide\nUne expérience en dentisterie omnipratique constitue un atout\nProfil recherché\nTitulaire du diplôme d'Assistant(e) Dentaire\nUne première expérience en cabinet ou en centre de santé dentaire est appréciée\nMaîtrise des techniques d'assistance au fauteuil\nConnaissance des règles d'hygiène, d'asepsie et de stérilisation\nSens de l'organisation, rigueur et autonomie\nBon relationnel et capacité à travailler en équipe\nSens de l'accueil et de la relation patient\nInformations complémentaires\nType de contrat : Intérim\nTemps de travail : Temps plein\nSalaire : 13.8 € - 13.8 € par heure",
       "origineOffre": {
         "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/0049943"
-      },
-      "extra": {
-        "dureeTravail": "",
-        "experience": "Débutant accepté",
-        "qualification": "",
-        "secteur": "Activités des agences de placement de main-d'œuvre",
-        "formation": "",
-        "competences": "",
-        "savoirEtre": "",
-        "permis": ""
-      }
-    },
-    {
-      "id": "0b03c422b455",
-      "source": "France Travail",
-      "intitule": "Assistant Dentaire En Intérim Dans Un Centre De Santé H/f (H/F)",
-      "entreprise": {
-        "nom": "Confidentiel"
-      },
-      "lieuTravail": {
-        "libelle": "13 - Marignane"
-      },
-      "typeContratLibelle": "Intérim - 1 Mois",
-      "salaire": {
-        "libelle": ""
-      },
-      "dateCreation": "2026-12-24T12:09:27.135Z",
-      "description": "Dans le cadre d'une mission d'intérim à pourvoir immédiatement, nous recherchons un(e) Assistant(e) Dentaire diplômé(e) pour renforcer une équipe dynamique au sein d'un centre de soins situé à Marignane.\n\nVous intégrerez une structure organisée, engagée dans la qualité de la prise en charge des patients et reconnue pour son accompagnement attentif et professionnel.\n\nLe centre dispose d'un plateau technique moderne et propose une activité complète en soins dentaires, incluant les soins conservateurs, la chirurgie dentaire, la prothèse, et selon l'organisation du site, des activités d'implantologie et d'orthodontie.\n\nVous évoluerez dans un environnement où la rigueur, l'efficacité et l'esprit d'équipe sont au cœur du fonctionnement.\n\nOrganisation du temps de travail :\n- Temps plein sur 3 jours par semaine\n\nProfil du candidat :\nAu sein de cette équipe, votre rôle sera essentiel pour assurer le bon déroulement des soins, aussi bien au fauteuil qu'en soutien administratif et organisationnel, vous serez responsable de :\n\n - Accueillir patients et gérer les rendez-vous\n - Actualiser les dossiers administratifs\n - Collaborer avec les organismes de santé\n - Gérer la facturation et le suivi financier\n - Préparer et assister le praticien au fauteuil\n - Assurer l'hygiène et la stérilisation du matériel\n - \n - Gérer le stock et les commandes de matériel\n\nCompétences techniques\n\n - Certificat de qualification professionnelle\n - AFGSU II\n - Radioprotection\n - Aisance avec les outils informatiques et logiciels métiers\n - Maîtrise du parcours patient\n - Maîtrise des protocoles d'hygiène et de stérilisation\n\nL'entreprise :\nTAGA Médical Marseille est votre partenaire de confiance pour le recrutement dans les secteurs paramédical, médical et social.\nSalaire :15 Euros/ Heure",
-      "origineOffre": {
-        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/0047774"
       },
       "extra": {
         "dureeTravail": "",
@@ -9489,36 +9489,6 @@
         "experience": "Débutant accepté",
         "qualification": "",
         "secteur": "",
-        "formation": "",
-        "competences": "",
-        "savoirEtre": "",
-        "permis": ""
-      }
-    },
-    {
-      "id": "14163c34171e",
-      "source": "France Travail",
-      "intitule": "Assistant / Assistante dentaire (H/F)",
-      "entreprise": {
-        "nom": "Taga Médical & Scientifique"
-      },
-      "lieuTravail": {
-        "libelle": "13 - Marseille 7e Arrondissement"
-      },
-      "typeContratLibelle": "CDI",
-      "salaire": {
-        "libelle": ""
-      },
-      "dateCreation": "2026-12-24T03:28:02.158Z",
-      "description": "Description du poste :\n\nTaga Médical recrute pour l'un de ses clients, un cabinet dentaire, un(e) assistant(e) dentaire qualifié(e) H/F.Description du poste :En tant qu'assistant(e) dentaire, vous jouerez un rôle clé dans le bon déroulement des activités du cabinet. Vos principales missions incluent :- Assistance au fauteuil : préparation des instruments et du matériel nécessaire pour les interventions, accompagnement du praticien pendant les soins.- Gestion administrative : prise de rendez-vous, accueil des patients, gestion des dossiers médicaux, et suivi des commandes de matériel.- Hygiène et stérilisation : vous veillerez à l'entretien et à la désinfection des équipements médicaux ainsi qu'à la bonne application des protocoles d'hygiène.Profil recherché :Nous recherchons une personne rigoureuse, dynamique et ayant un bon relationnel avec les patients. Vous devez posséder :- Diplôme d'assistante dentaire (ou équivalent reconnu).- Expérience en cabinet dentaire appréciée.- Maîtrise des outils informatiques liés à la gestion administrative.- Connaissance des protocoles d'hygiène et de stérilisation.Qualités requises :- Sens de l'organisation et réactivité.- Bon esprit d'équipe.- Capacité à rassurer les patients et à instaurer un climat de confiance.Conditions et avantages :Nous proposons une rémunération attractive en fonction de l'expérience et des compétences. Ce poste est à pourvoir immédiatement avec possibilité d'évolution selon les performances.Comment postuler ?Si ce poste vous intéresse et que vous êtes disponible, n'hésitez pas à postuler.",
-      "origineOffre": {
-        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/0038324"
-      },
-      "extra": {
-        "dureeTravail": "",
-        "experience": "Débutant accepté",
-        "qualification": "",
-        "secteur": "Autres activités de soutien aux entreprises n.c.a.",
         "formation": "",
         "competences": "",
         "savoirEtre": "",
@@ -9736,66 +9706,6 @@
       }
     },
     {
-      "id": "e5844b4c7521",
-      "source": "France Travail",
-      "intitule": "Assistant(e) Dentaire qualifié(e) (H/F)",
-      "entreprise": {
-        "nom": "Confidentiel"
-      },
-      "lieuTravail": {
-        "libelle": "75 - Paris"
-      },
-      "typeContratLibelle": "CDI",
-      "salaire": {
-        "libelle": ""
-      },
-      "dateCreation": "2026-12-23T21:32:24.271Z",
-      "description": "N'hésitez pas à consulter nos offres sur notre site www.evolusante.fr\n\nVous êtes assistant(e) dentaire qualifié(e) et souhaitez évoluer dans un environnement technique, moderne et entièrement dédié à la chirurgie ?\n\nSitué dans le 11e arrondissement de Paris, notre cabinet de chirurgie dentaire exclusive recherche un(e) assistant(e) dentaire qualifié(e) pour rejoindre une équipe investie, exigeante et passionnée par son métier.\n\nVous intégrerez une structure moderne, dotée d'un plateau technique de haut niveau, où précision, rigueur et qualité des soins sont au cœur du quotidien.\n\nLe poste est exclusivement clinique. En véritable binôme avec les praticiens, vous participerez à la préparation des interventions, à l'assistance au fauteuil, à la gestion des protocoles chirurgicaux, à la stérilisation ainsi qu'au bon déroulement de chaque prise en charge.\n\nVous travaillerez dans un environnement où chaque détail compte, avec une organisation pensée pour permettre à chacun de se concentrer pleinement sur la qualité des soins et le confort des patients.\n\nNous recherchons une personne dynamique, rigoureuse, volontaire et parfaitement à l'aise dans le travail en équipe, avec un excellent sens du relationnel et une vraie envie de s'investir dans une pratique chirurgicale exigeante.\n\nUne expérience en chirurgie constitue naturellement un atout, mais au-delà de votre parcours, nous recherchons surtout une personne impliquée, curieuse et désireuse de continuer à développer ses compétences.\n\nSi vous souhaitez donner une nouvelle dimension à votre métier, rejoindre un cabinet spécialisé et évoluer dans un environnement où technicité, excellence et esprit d'équipe se rencontrent, nous serons ravis de vous rencontrer.\n\nLe poste\n\n* Travail à 4 mains\n* Assister le chirurgien au bloc opératoire\n* Préparation des plateaux techniques avant chaque soin\n* Développe, identifie et classe les clichés radios\n* Décontaminer, nettoie, stériliser et ranger le matériel\n* Gérer les déchets\n* Seconder le praticien dans son explication de plan de traitement\n* Gestion et suivi des dossiers patients\n* Assurer la liaison avec les labos de prothèses\n\nProfil\n\n* Bonne orthographe\n* Bonne élocution\n* Maitrise du pack office Word Excel\n* Ponctualité\n* Sens du travail en équipe\n\nDiplôme\n\n* Titre RNCP Assistant(e) dentaire\n\nLogiciel Dentaire\n\n* Logos\n\nLogiciel Médical\n\n* Doctolib\n\nHoraires\n\nHoraires du cabinet\n\nLundi 09:00-13:00 14:00-19:00\n\nMardi 09:00-13:00 14:00-19:00\n\nMercredi 09:00-13:00 14:00-19:00\n\nJeudi 09:00-13:00 14:00-19:00\n\nVendredi 8h30 - 12h00 ou 15h00 - 18h00\n\nUn vendredi sur deux travaillé en alternance : un vendredi matin, puis le vendredi suivant l'après-midi.Poste sur 39 heures\n\nType de contrat\n\n* CDI\n\nRémunération\n\nDe 2400€ à 2650€ brut\n\nRémunération : 2 400,00€ à 2 650,00€ par mois\n\nLieu du poste : En présentiel",
-      "origineOffre": {
-        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/0032076"
-      },
-      "extra": {
-        "dureeTravail": "",
-        "experience": "Débutant accepté",
-        "qualification": "",
-        "secteur": "",
-        "formation": "",
-        "competences": "",
-        "savoirEtre": "",
-        "permis": ""
-      }
-    },
-    {
-      "id": "f6e4f63d99a4",
-      "source": "France Travail",
-      "intitule": "Assistant(e) dentaire qualifié(e)  (H/F)",
-      "entreprise": {
-        "nom": "Confidentiel"
-      },
-      "lieuTravail": {
-        "libelle": "27 - Vernon"
-      },
-      "typeContratLibelle": "CDI",
-      "salaire": {
-        "libelle": ""
-      },
-      "dateCreation": "2026-12-23T19:09:06.177Z",
-      "description": "Nous recrutons un(e) Assistant(e) Dentaire Qualifié(e) dans le cadre d'un CDD, afin de renforcer notre équipe et continuer à offrir à nos patients une expérience optimale.\nPourquoi rejoindre Dentego ?\n Centres modernes équipés des dernières technologies (ETK, Biotech, A-Dec, Geistlich, 3Shape)\n\n Une organisation qui valorise le travail en équipe\n\n Opportunités de mobilité interne partout en France\n\n Avantages sociaux : mutuelle, prévoyance santé\n\n Formations et perspectives d'évolution grâce à notre Académie Dentego\nVos missions\n- Préparer et réassortir le cabinet\n\n- Assurer un travail à quatre mains avec le praticien\n\n- Gérer le nettoyage, la désinfection et la stérilisation dans le respect des normes\n\n- Assurer le suivi des prothèses\n\n\n\nVotre profil\n- Diplôme d'Assistant(e) Dentaire Qualifié(e) requis\n\n- Qualités attendues: rigueur, organisation, sens relationnel et pédagogie\n\n- Tous niveaux d'expérience acceptés\n\nConditions du poste\n- CDD à pourvoir dès maintenant\n\n- Durée : selon besoin (remplacement ou renfort)\n\n- Rémunération attractive selon votre profil\n\n- Avantages : mutuelle, retraite complémentaire, prévoyance\n\n- Offre de formation continue pour développer vos compétences\n\nCette opportunité vous intéresse ?\n\nPostulez dès maintenant en répondant à cette annonce !",
-      "origineOffre": {
-        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/0030713"
-      },
-      "extra": {
-        "dureeTravail": "",
-        "experience": "1 An(s)",
-        "qualification": "",
-        "secteur": "",
-        "formation": "",
-        "competences": "",
-        "savoirEtre": "",
-        "permis": ""
-      }
-    },
-    {
       "id": "ff1036384951",
       "source": "France Travail",
       "intitule": "Assistant dentaire  (H/F)",
@@ -9856,66 +9766,6 @@
       }
     },
     {
-      "id": "1b6c400ef87a",
-      "source": "France Travail",
-      "intitule": "Assistant(e) Dentaire qualifié(e) (H/F)",
-      "entreprise": {
-        "nom": "Confidentiel"
-      },
-      "lieuTravail": {
-        "libelle": "75 - Paris"
-      },
-      "typeContratLibelle": "CDI",
-      "salaire": {
-        "libelle": ""
-      },
-      "dateCreation": "2026-12-22T21:32:22.498Z",
-      "description": "N'hésitez pas à consulter nos offres sur notre site www.evolusante.fr\n\nCabinet dentaire situé dans le 15e arrondissement de Paris recherche un(e) assistant(e) dentaire qualifié(e) !\n\nCabinet moderne et équipé des dernières technologies, la qualité de soins proposée à nos patients est notre priorité.\n\nVous rejoindrez une équipe composée de professionnels dévoués et passionnés qui travaillent ensemble pour offrir la meilleure expérience possible à nos patients.\n\nVous serez principalement rattaché(e) à un praticien pratiquant la chirurgie. Le poste est uniquement clinique.\n\nCadre de travail agréable et stimulant avec une ambiance conviviale.\n\nAlors si vous êtes dynamique, passionné(e) et gagnez vite en autonomie ; n'hésitez pas à postuler nous attendons avec impatience de vous rencontrer.\n\nLe poste\n\n* Travail à 4 mains\n* Préparation des plateaux technique avant chaque soin\n* Décontamine, nettoie, stérilise et range le matériel\n* Développe, identifie et classe les cliches radios\n* Gérer les déchets\n* Gérer les stocks des consommables médicaux\n* Assurer la liaison avec les labos de prothèses\n* Collaborer à l'éducation des patients en matière d'hygiène buccodentaire\n* Réalisation des modèles d'Etude et gouttière\n\nProfil\n\n* Bonne orthographe\n* Bonne élocution\n\nDiplôme\n\n* Titre RNCP Assistant(e) dentaire\n\nLogiciel Dentaire\n\n* Logos-w\n\nLogiciel Médical\n\n* Doctolib\n\nHoraires\n\nLundi 09:00-13:00 14:00-19:00\n\nMardi 09:00-13:00 14:00-19:00\n\nJeudi 09:00-13:00 14:00-19:00\n\nVendredi 09:00-13:00 14:00-19:00\n\nType de contrat\n\n* CDI\n\nRémunération\n\nEntre 2308€ et 2600€ brut\n\nRémunération : 2 308,00€ à 2 600,00€ par mois\n\nLieu du poste : En présentiel",
-      "origineOffre": {
-        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/9999195"
-      },
-      "extra": {
-        "dureeTravail": "",
-        "experience": "Débutant accepté",
-        "qualification": "",
-        "secteur": "",
-        "formation": "",
-        "competences": "",
-        "savoirEtre": "",
-        "permis": ""
-      }
-    },
-    {
-      "id": "e55db9a8b1cb",
-      "source": "France Travail",
-      "intitule": "Assistant dentaire H/F en apprentissage",
-      "entreprise": {
-        "nom": "Confidentiel"
-      },
-      "lieuTravail": {
-        "libelle": "59 - Nord"
-      },
-      "typeContratLibelle": "CDI",
-      "salaire": {
-        "libelle": ""
-      },
-      "dateCreation": "2026-12-22T21:32:15.757Z",
-      "description": "Tu as envie de rejoindre une équipe soudée, passionnée et tournée vers l'excellence ?\nTu débordes d'énergie, tu as soif d'apprendre, de progresser et de contribuer à une expérience patient irréprochable ?\n\nAlors tu es peut-être la personne que nous recherchons pour compléter notre équipe !\n\nNotre cabinet dentaire AURA est situé à Marcq-en-Barœul. Reconnu pour la qualité de ses soins et de son accompagnement patient, il évolue en permanence pour offrir le meilleur à chacun.\n\nNous recherchons une personnalité dynamique, solaire, débrouillarde et motivée, prête à s'investir pleinement dans une structure exigeante et bienveillante.\n\nTes missions\n\nClinique / Paraclinique\n\n* Assistance au fauteuil (travail à quatre mains)\n* Préparation et organisation des salles de soins\n* Stérilisation et gestion du matériel\n* Application rigoureuse des protocoles d'hygiène et d'asepsie\n* Accompagnement des patients avant, pendant et après les soins\n\nAdministratif\n\n* Accueil physique des patients\n* Gestion des rendez-vous\n* Suivi des dossiers patients\n* Participation à la vie administrative du cabinet\n\nProfil recherché\n\n* Dynamisme, motivation et sens du service\n* Excellent relationnel et esprit d'équipe\n* Envie de s'impliquer et de progresser\n* Capacité à évoluer dans un environnement structuré et exigeant\n\nTu veux intégrer une équipe qui avance ensemble et place l'excellence au cœur de tout ?\nNous serons ravis de découvrir ta candidature et ta lettre de motivation \n\nType d'emploi : Temps plein, CDI, Alternance\n\nRémunération : 1 800,00€ à 2 500,00€ par mois\n\nLieu du poste : En présentiel",
-      "origineOffre": {
-        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/9999011"
-      },
-      "extra": {
-        "dureeTravail": "",
-        "experience": "Débutant accepté",
-        "qualification": "",
-        "secteur": "",
-        "formation": "",
-        "competences": "",
-        "savoirEtre": "",
-        "permis": ""
-      }
-    },
-    {
       "id": "ea0ca2e1984c",
       "source": "France Travail",
       "intitule": "Assistant(e) dentaire H/F",
@@ -9933,36 +9783,6 @@
       "description": "Dans le cadre d'une ouverture d'un cabinet dentaire situé à Vannes, je recherche un(e) assistant(e) dentaire pour rejoindre le cabinet.\n\nVos missions:\nEn lien étroit avec le chirurgien-dentiste, vous assurez l'organisation et le bon déroulement des soins.\n- Assistance au fauteuil : préparer le matériel et les produits nécessaires aux actes, assister le praticien pendant les soins.\n- Hygiène et stérilisation : nettoyer, désinfecter, conditionner et stériliser les instruments selon les protocoles en vigueur.\n- Gestion des commandes et des stocks.\n\nProfil recherché :\n- Titulaire du titre professionnel d'assistant(e) dentaire.\n- Rigoureux (se), organisé(e) et doté(e) d'un excellent sens du relationnel et de l'écoute.\n- Esprit d'équipe, calme et capacité d'adaptation face aux imprévus.\n- La maîtrise du logiciel LOGOSW est un plus.\n\nConditions du poste :\n- CDI à temps plein (35 h/semaine réparties sur 4,5 jours hors mercredi après-midi et week-end)\n- Prise de poste dès le 1er février 2027.\n- Rémunération selon la grille de la Convention Collective des cabinets dentaires.\n- Autres avantages : prime de 13ème mois; 7 semaines de congés payés.\n\nSi mon offre d'emploi vous intéresse, n'hésitez pas à m'adresser votre CV et votre lettre de motivation.\n\nRémunération : 2 000,00€ à 2 500,00€ par mois\n\nLieu du poste : En présentiel",
       "origineOffre": {
         "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/9998874"
-      },
-      "extra": {
-        "dureeTravail": "",
-        "experience": "Débutant accepté",
-        "qualification": "",
-        "secteur": "",
-        "formation": "",
-        "competences": "",
-        "savoirEtre": "",
-        "permis": ""
-      }
-    },
-    {
-      "id": "a35aaed78dc4",
-      "source": "France Travail",
-      "intitule": "Assistant(e) Dentaire Qualifié(e) (H/F)",
-      "entreprise": {
-        "nom": "Confidentiel"
-      },
-      "lieuTravail": {
-        "libelle": "75 - Paris"
-      },
-      "typeContratLibelle": "CDI",
-      "salaire": {
-        "libelle": ""
-      },
-      "dateCreation": "2026-12-22T21:32:03.354Z",
-      "description": "N'hésitez pas à consulter nos offres sur notre site www.evolusante.fr\n\nCabinet dentaire haut de gamme situé dans le 10e arrondissement de Paris recrute un(e) assistant(e) dentaire qualifié(e) !\n\nVous rejoindrez une équipe dynamique et conviviale composée de 4 praticiens, 6 assistant(e)s dentaires diplômé(e)s et une secrétaire.\n\nCe que nous offrons :\n\n* Un cadre de travail agréable et moderne\n* Une ambiance bienveillante et familiale\n* Des missions variées au sein d'une équipe soudée\n\nProfil recherché :\n\nVous êtes titulaire du diplôme d'assistant(e) dentaire, rigoureux(se), organisé(e) et vous aimez travailler en équipe. Votre sens du service et votre sourire seront vos meilleurs atouts.\n\nSi vous souhaitez vous épanouir au sein d'un cabinet accueillant et dynamique, rejoignez-nous !\n\nLe poste\n\n* Travail à 4 mains\n* Préparation des plateaux technique avant chaque soin\n* Préparer et manipuler les équipements médicaux en lien avec les interventions\n* Assister le chirurgien au bloc opératoire\n* Développe, identifie et classe les clichés radios\n* Décontaminer, nettoie, stériliser et ranger le matériel\n* Gérer les déchets\n* Assurer la liaison avec les labos de prothèses\n\nProfil\n\n* Bonne orthographe\n* Bonne élocution\n* Sens du travail en équipe\n\nDiplôme\n\n* Titre RNCP Assistant(e) dentaire\n\nLogiciel Dentaire\n\n* Visiodent\n\nLogiciel Médical\n\n* Doctolib\n\nHoraires\n\nLundi 9:00 13:00 - 14:00 19:00\n\nMardi 9:00 13:00 - 14:00 19:00\n\nMercredi 9:00 13:00 - 14:00 19:00\n\nJeudi 9:00 13:00 - 14:00 19:00\n\nVendredi 9:00 13:00 - 14:00 19:00\n\nSamedi 9:00 13:00 - 14:00 19:00\n\nHoraires modulables selon les besoins du cabinet\n\nType de contrat\n\n* CDI\n\nRémunération\n\nEntre 2308€ et 2564€ brut\n\nRémunération : 2 308,00€ à 2 564,00€ par mois\n\nLieu du poste : En présentiel",
-      "origineOffre": {
-        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/9998710"
       },
       "extra": {
         "dureeTravail": "",
@@ -10173,36 +9993,6 @@
       "description": "Nous recherchons un assistant ou une assistante dentaire pour rejoindre notre cabinet dentaire dynamique. Vous serez un(e) membre clé de notre équipe, chargé(e) de soutenir les dentistes dans leurs activités quotidiennes et d'assurer une expérience positive pour nos patients.\n\nResponsabilités\n\n* Accueillir les patients et gérer leur dossier médical\n* Préparer le matériel nécessaire pour les consultations et les interventions dentaires\n* Assister le dentiste lors des soins et des traitements\n* Expliquer aux patients les procédures et les soins à suivre\n* Gérer l'approvisionnement en matériel dentaire et en produits médicaux\n* Maintenir la propreté et l'organisation de l'espace de travail\n* Utiliser la terminologie médicale appropriée dans la communication avec l'équipe et les patients\n* Participer à la gestion administrative du cabinet, y compris le codage médical\n\nProfil recherché\nVous êtes fait(e) pour ce poste si :\n\n* Vous avez une formation en assistance dentaire ou souhaitez vous former\n* Vous avez un excellent sens du relationnel et aimez travailler avec le public et en équipe\n* Vous êtes organisé(e), rigoureux(se) et capable de gérer plusieurs tâches simultanément\n\nSi vous souhaitez évoluer dans un environnement professionnel stimulant où votre contribution est valorisée, rejoignez notre équipe !\n\nType d'emploi : Temps plein, CDI, Alternance\n\nRémunération : 1 698,96€ à 2 541,90€ par mois\n\nLieu du poste : En présentiel",
       "origineOffre": {
         "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/9912043"
-      },
-      "extra": {
-        "dureeTravail": "",
-        "experience": "Débutant accepté",
-        "qualification": "",
-        "secteur": "",
-        "formation": "",
-        "competences": "",
-        "savoirEtre": "",
-        "permis": ""
-      }
-    },
-    {
-      "id": "d3f4c9a7e8a0",
-      "source": "France Travail",
-      "intitule": "Assistant(e) dentaire H/F qualifié(e)",
-      "entreprise": {
-        "nom": "Confidentiel"
-      },
-      "lieuTravail": {
-        "libelle": "24 - Saint-Géry"
-      },
-      "typeContratLibelle": "CDI",
-      "salaire": {
-        "libelle": ""
-      },
-      "dateCreation": "2026-12-18T21:31:58.247Z",
-      "description": "À propos du poste\nEn tant qu'assistant dentaire ou assistante dentaire qualifié(e), vous contribuez au bon déroulement des soins et accompagnez les patient(e)s avec attention. Vous préparez le matériel, assistez le ou la praticien(ne) pendant les interventions et veillez à la qualité de l'accueil. Votre contribution: une préparation rigoureuse aide l'équipe soignante à travailler efficacement et permet aux patient(e)s de bénéficier d'un accompagnement attentif.\n\nResponsabilités\n\n* Préparez et organisez les instruments et le matériel nécessaires aux soins dentaires.\n* Assistez le ou la praticien(ne) pendant les actes et accompagnez les patient(e)s, notamment les enfants.\n* Gérez les informations utiles aux dossiers, le codage médical et les tâches de suivi associées.\n* Contribuez à la prise et au traitement de l'imagerie médicale, dans le cadre des soins.\n\nProfil recherché\n\nCompétences requises: vous mobilisez vos connaissances en assistance dentaire, anatomie et terminologie médicale pour soutenir les soins et communiquer avec l'équipe. Atouts appréciés: une expérience auprès d'enfants, la pratique de l'imagerie médicale et la maîtrise du codage médical vous aideront à contribuer aux différentes missions du poste.\n\nRémunération : à partir de 2 112,00€ par mois\n\nLieu du poste : En présentiel",
-      "origineOffre": {
-        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/9911821"
       },
       "extra": {
         "dureeTravail": "",
@@ -11553,36 +11343,6 @@
       "description": "Notre client est un cabinet dentaire situé à DREUX offrant des soins dentaires complets.\nQuel sont les moyens de transport pour se rendre au travail ?\n- En voiture, un parking gratuit vous attend à deux pas.\nPourquoi rejoindre cet établissement ?\nL'établissement reconnu, offre stabilité et accorde une attention particulière au bien-être de ses salarié(e)s, constituant ainsi un cadre professionnel idéal pour développer vos compétences et vous épanouir pleinement.Souhaitez-vous contribuer aux tâches d'Assistant dentaire (F/H) au sein d'un cabinet dentaire ?\nAu sein d'un établissement dentaire, vous contribuez à la qualité des soins, à l'accueil des patientes et patients ainsi qu'au respect des protocoles sanitaires \n- Vous assistez le praticien ou la praticienne au fauteuil durant les soins \n- Vous préparez les instruments, dispositifs et matériaux nécessaires aux interventions \n- Vous accueillez, informez et accompagnez les patientes et patients tout au long de leur prise en charge \n- Vous assurez le nettoyage, la désinfection et la stérilisation du matériel selon les protocoles établis \n- Vous participez à la gestion administrative des dossiers patients à l'aide du logiciel Julie\n\nVoilà ce que notre client vous propose :\n- Contrat: CDD avec possibilité d'évolution\n\n- Durée: 31/jours\n\n- Salaire: 1600 à 2000 euros net/mois",
       "origineOffre": {
         "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/9650450"
-      },
-      "extra": {
-        "dureeTravail": "",
-        "experience": "Débutant accepté",
-        "qualification": "",
-        "secteur": "",
-        "formation": "",
-        "competences": "",
-        "savoirEtre": "",
-        "permis": ""
-      }
-    },
-    {
-      "id": "78ddde9c95e4",
-      "source": "France Travail",
-      "intitule": "Assistant(e) dentaire en orthodontie H/F ou souhaitant faire la formation",
-      "entreprise": {
-        "nom": "Confidentiel"
-      },
-      "lieuTravail": {
-        "libelle": "68 - Fulleren"
-      },
-      "typeContratLibelle": "CDI",
-      "salaire": {
-        "libelle": ""
-      },
-      "dateCreation": "2026-12-09T21:32:37.925Z",
-      "description": "À propos du poste\nEn tant qu'assistant ou assistante dentaire en orthodontie, vous contribuez au bon déroulement des soins et accompagnez les patient(e)s avec attention. Vous préparez l'environnement de travail, soutenez l'équipe pendant les rendez-vous et veillez à une prise en charge organisée, adaptée aux adultes comme aux enfants.\n\nResponsabilités\n\n* Préparez le matériel et les instruments nécessaires aux soins orthodontiques, puis assurez leur rangement selon les procédures établies.\n* Assistez le ou la praticien(ne) pendant les actes et accompagnez les patient(e)s, notamment pédiatriques, avec une communication rassurante.\n* Participez à la réalisation et à la gestion des images médicales, ainsi qu'au suivi des dossiers et au codage des actes.\n* Votre contribution: une préparation rigoureuse aide l'équipe à travailler efficacement et permet aux patient(e)s de bénéficier d'un accompagnement fluide.\n\nProfil recherché\n\nRecherchons une personne souhaitant faire la formation diplômante d'assistante dentaire.\n\nLieu du poste : En présentiel",
-      "origineOffre": {
-        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/9639938"
       },
       "extra": {
         "dureeTravail": "",
@@ -13486,36 +13246,6 @@
       }
     },
     {
-      "id": "2139c71ec269",
-      "source": "France Travail",
-      "intitule": "ASSISTANT DENTAIRE (H/F)",
-      "entreprise": {
-        "nom": "Adecco Medical"
-      },
-      "lieuTravail": {
-        "libelle": "Île-de-France"
-      },
-      "typeContratLibelle": "Intérim - 21 Jour(s)",
-      "salaire": {
-        "libelle": ""
-      },
-      "dateCreation": "2026-11-25T08:04:59.405Z",
-      "description": "En tant qu'assistant dentaire diplômé (H/F) au sein d'un cabinet dentaire, votre rôle est d'assister le dentiste lors des examens, des traitements et des tâches administratives pour assurer le bon fonctionnement du cabinet dentaire et le confort des patients.Dans ce cadre, vos missions consistent à :- Accueillir les patients et les installer confortablement dans la salle d'attente ou dans la salle de soins,- Préparer les instruments et les matériaux nécessaires pour les interventions dentaires,- Assister le dentiste pendant les examens et les traitements dentaires,- Préparer les patients pour les interventions en expliquant les procédures et en répondant à leurs questions,- Stériliser et désinfecter les instruments dentaires après chaque utilisation,- Prendre des radiographies dentaires selon les instructions du dentiste,- Effectuer des travaux de laboratoire dentaire tels que la fabrication de moulages dentaires,- Effectuer des tâches administratives telles que la gestion des rendez-vous, la tenue des dossiers des patients et le traitement des paiements,- Fournir des instructions aux patients sur les soins post-opératoires et l'hygiène dentaire,- Maintenir la propreté et l'ordre dans le cabinet dentaire.Alors, qu'en dites-vous ? Prêt(e) à relever le défi ?",
-      "origineOffre": {
-        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/9174749"
-      },
-      "extra": {
-        "dureeTravail": "",
-        "experience": "1 An(s)",
-        "qualification": "",
-        "secteur": "Pratique dentaire",
-        "formation": "",
-        "competences": "",
-        "savoirEtre": "",
-        "permis": ""
-      }
-    },
-    {
       "id": "968e37be7aac",
       "source": "France Travail",
       "intitule": "ASSISTANT DENTAIRE H/F",
@@ -14079,6 +13809,66 @@
         "experience": "1 An(s)",
         "qualification": "",
         "secteur": "Activités des agences de travail temporaire",
+        "formation": "",
+        "competences": "",
+        "savoirEtre": "",
+        "permis": ""
+      }
+    },
+    {
+      "id": "d34e55c5bff0",
+      "source": "France Travail",
+      "intitule": "Assistant(e) Dentair(e) H/f (H/F)",
+      "entreprise": {
+        "nom": "Confidentiel"
+      },
+      "lieuTravail": {
+        "libelle": "13 - Marseille"
+      },
+      "typeContratLibelle": "CDI",
+      "salaire": {
+        "libelle": ""
+      },
+      "dateCreation": "2026-12-25T12:05:21.640Z",
+      "description": "Taga Médical recrute pour l'un de ses clients, un cabinet dentaire, un(e) assistant(e) dentaire qualifié(e) H/F.\n\nDescription du poste :\n\nEn tant qu'assistant(e) dentaire, vous jouerez un rôle clé dans le bon déroulement des activités du cabinet. Vos principales missions incluent :\n\n- Assistance au fauteuil : préparation des instruments et du matériel nécessaire pour les interventions, accompagnement du praticien pendant les soins.\n- Gestion administrative : prise de rendez-vous, accueil des patients, gestion des dossiers médicaux, et suivi des commandes de matériel.\n- Hygiène et stérilisation : vous veillerez à l'entretien et à la désinfection des équipements médicaux ainsi qu'à la bonne application des protocoles d'hygiène.\n\nProfil recherché :\n\nNous recherchons une personne rigoureuse, dynamique et ayant un bon relationnel avec les patients. \n\nVous devez posséder :\n\n- Diplôme d'assistant(e) dentaire (ou équivalent reconnu).\n- Expérience en cabinet dentaire appréciée.\n- Maîtrise des outils informatiques liés à la gestion administrative.\n- Connaissance des protocoles d'hygiène et de stérilisation.\n\nQualités requises :\n\n- Sens de l'organisation et réactivité.\n- Bon esprit d'équipe.\n- Capacité à rassurer les patients et à instaurer un climat de confiance.\n\nConditions et avantages :\n\nNous proposons une rémunération attractive en fonction de l'expérience et des compétences. Ce poste est à pourvoir immédiatement avec possibilité d'évolution selon les performances.\nComment postuler ?\n\nSi ce poste vous intéresse et que vous êtes disponible, n'hésitez pas à postuler.\nSalaire :13E - 14E/HEURE",
+      "origineOffre": {
+        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/0071003"
+      },
+      "extra": {
+        "dureeTravail": "",
+        "experience": "Débutant accepté",
+        "qualification": "",
+        "secteur": "",
+        "formation": "",
+        "competences": "",
+        "savoirEtre": "",
+        "permis": ""
+      }
+    },
+    {
+      "id": "dd6fe742745d",
+      "source": "France Travail",
+      "intitule": "Aide dentaire (H/F)",
+      "entreprise": {
+        "nom": "Confidentiel"
+      },
+      "lieuTravail": {
+        "libelle": "75 - Paris"
+      },
+      "typeContratLibelle": "CDI",
+      "salaire": {
+        "libelle": ""
+      },
+      "dateCreation": "2026-12-24T19:06:25.770Z",
+      "description": "Vos missions principales :\n\n- Accueil physique des patients,\n- Préparation du fauteuil et de l'instrumentation nécessaire à la réalisation des actes,\n- Assistance au fauteuil du praticien et du traitement dossier patient informatisé,\n- Gestion et bonne réception du matériel médical,\n- Mise en place et respect des normes d'hygiène dans le cabinet du praticien.\n\nProfil & compétences recherchés :\n\n- Vous êtes titulaire du diplôme d'Assistant(e) Dentaire ou équivalent et vous disposez d'une expérience significative dans un service dentaire,\n- Vous maitrisez les outils informatiques et les logiciels métiers type Doctolib, Galaxie,\n- Vous aimez travailler en binôme,\n- Vous avez une excellente présentation et une bonne expression orale,\n- Vous êtes organisé(e), autonome, discret(e), accueillant(e) et souriant(e).",
+      "origineOffre": {
+        "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/0053889"
+      },
+      "extra": {
+        "dureeTravail": "",
+        "experience": "2 An(s)",
+        "qualification": "",
+        "secteur": "",
         "formation": "",
         "competences": "",
         "savoirEtre": "",
